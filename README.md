@@ -27,5 +27,5 @@ No database is used — all data is stored **in memory**.
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/rajnasit-dev/rest-api.git
-cd rest-api
+git clone https://github.com/rajnasit-dev/REST-api.git
+cd REST-api
